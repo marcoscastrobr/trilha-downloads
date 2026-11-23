@@ -1,19 +1,14 @@
 {
-  "versao": "0.9.3",
-  "instalador": "https://github.com/marcoscastrobr/trilha-downloads/releases/download/v0.9.3/Trilha-Setup-0.9.3.exe",
-  "instaladorSha256": "f7c562be34a8bec0286a879fc14f9281f67c8660c7194632e11e5927259f5a9c",
+  "versao": "1.0.0",
+  "instalador": "https://github.com/marcoscastrobr/trilha-downloads/releases/download/v1.0.0/Trilha-Setup-1.0.0.exe",
+  "instaladorSha256": "8683e51f2b2203875d3635bed99595aa02b9db5f5f765cbeaac04b7b0e21f804",
   "novidades": [
-    "Adicionar música ficou mais fácil: escolha as faixas direto na pasta ou arraste a pasta para a janela do Trilha.",
-    "Leitura de MP3 melhorada: mais arquivos abrem sem precisar converter.",
-    "Pads em qualquer formato: MP3, WAV, FLAC e os outros funcionam igual.",
-    "A música abre na hora, mesmo depois de trocar de placa de som.",
-    "Ajustar as partes ficou mais preciso: arraste a borda para qualquer lado, também entre os tempos.",
-    "Renomeie as faixas: clique duas vezes no nome da faixa, no mixer.",
-    "O click do Trilha pode tocar no lugar do click da música, no tempo dela (Ajustes → Click).",
-    "Cifra: escolha quanto antes ela passa para a próxima parte, ou mostre só a parte da vez (Ajustes → Cifra).",
-    "MIDI: + e − do BPM do click, e mute e solo de cada faixa.",
-    "Atualizar ficou mais fácil: nas próximas versões, é só clicar em Atualizar agora.",
-    "Até 2 aparelhos por conta: o principal e o reserva."
+    "DM, a direção musical: ligue um microfone na placa e fale com a banda, o ministro, o técnico ou o PA, cada um na sua saída (Ajustes → DM).",
+    "Botões de falar no mixer: segure para falar ou deixe ligado. Segurar o Talk cala o PA, e ele volta quando você solta.",
+    "O DM também funciona pelo MIDI, pedal, teclado e controle remoto no celular ou tablet.",
+    "O mixer agora aparece mesmo sem música aberta, com o DM ligado.",
+    "Suporte a ASIO®, para menos atraso com a sua placa (Ajustes → Áudio). ASIO is a registered trademark of Steinberg Media Technologies GmbH.",
+    "Painel do driver e nomes das entradas e saídas da placa direto nos Ajustes, no ASIO."
   ],
   "pagina": "https://trilha-multitracks.pages.dev/",
   "apoio": "https://trilha-multitracks.pages.dev/apoiar",
