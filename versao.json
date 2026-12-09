@@ -1,14 +1,17 @@
 {
-  "versao": "1.0.0",
-  "instalador": "https://github.com/marcoscastrobr/trilha-downloads/releases/download/v1.0.0/Trilha-Setup-1.0.0.exe",
-  "instaladorSha256": "176bc610780f30642ec41d2f2c5db485449ac2d3c2591f9d75e33b19b4d97d97",
+  "versao": "1.1.0",
+  "instalador": "https://github.com/marcoscastrobr/trilha-downloads/releases/download/v1.1.0/Trilha-Setup-1.1.0.exe",
+  "instaladorSha256": "831a95e539653efb8477bd379128bbed4e1744abf16c424648252b09b07d7529",
   "novidades": [
-    "DM, a direção musical: ligue um microfone na placa e fale com a banda, o ministro, o técnico ou o PA, cada um na sua saída (Ajustes → DM).",
-    "Botões de falar no mixer: segure para falar ou deixe ligado. Segurar o Talk cala o PA, e ele volta quando você solta.",
-    "O DM também funciona pelo MIDI, pedal, teclado e controle remoto no celular ou tablet.",
-    "O mixer agora aparece mesmo sem música aberta, com o DM ligado.",
-    "Suporte a ASIO®, para menos atraso com a sua placa (Ajustes → Áudio). ASIO is a registered trademark of Steinberg Media Technologies GmbH.",
-    "Painel do driver e nomes das entradas e saídas da placa direto nos Ajustes, no ASIO."
+    "Letra separada da cifra, com tela própria para o telão.",
+    "Botão Otimizar: arruma a cifra colada do site.",
+    "Letra no celular e no tablet.",
+    "Exportar a música em MP3 ou WAV.",
+    "Levar cenas e músicas para outro computador.",
+    "Mudar o tom ficou mais leve e mais estável.",
+    "O Trilha lembra a sua placa de som.",
+    "Master só dos instrumentos, sem o click e a guia.",
+    "A cifra acompanha o tom e as partes."
   ],
   "pagina": "https://trilha-multitracks.pages.dev/",
   "apoio": "https://trilha-multitracks.pages.dev/apoiar",
